@@ -27,14 +27,14 @@ I enjoy designing, building and programming projects that combine mechanical eng
 ## Projects
 
 - RatRover - (Lunar rover)
-- Firs Tech Chalange Robotics - (Team
+- Firs Tech Chalange Robotics - (Team #29120)
 - 🏡 SmartHouse_bot - (Smart house system with ESP32 / ESP8266)
 - LILA-1 - (Flight computer with rocket)
 - Other projects
 
 ## Connect with me
 
-[Gmail](ratmirtyutyunik2012@gmail.com)
+[Gmail],(ratmirtyutyunik2012@gmail.com)
 [Instagram](https://www.instagram.com/t.ratmir_)
 Thanks for visiting my profile!
 
