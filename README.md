@@ -34,7 +34,7 @@ I enjoy designing, building and programming projects that combine mechanical eng
 
 ## Connect with me
 
-[Gmail],(ratmirtyutyunik2012@gmail.com)
+[Gmail](ratmirtyutyunik2012@gmail.com),
 [Instagram](https://www.instagram.com/t.ratmir_)
 Thanks for visiting my profile!
 
